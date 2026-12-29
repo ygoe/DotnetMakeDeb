@@ -10,7 +10,7 @@ Creates a .deb Debian binary package from a specification file through the dotne
 
 ### dotnet local tool
 
-Install the NuGet package **Unclassified.DotnetMakeDeb** to your project directory. Then you can run it from the project directory to create your Debian package. This requires the [.NET 6.0 runtime](https://dotnet.microsoft.com/download) to be installed.
+Install the NuGet package **Unclassified.DotnetMakeDeb** to your project directory. Then you can run it from the project directory to create your Debian package. This requires the [.NET runtime](https://dotnet.microsoft.com/download) 6.0 or later to be installed.
 
 Installation:
 
@@ -24,7 +24,7 @@ Command invocation:
 
 ### dotnet global tool
 
-Install the NuGet package **Unclassified.DotnetMakeDeb** as a global tool. Then you can run it from all directories to create your Debian package. This requires the [.NET 6.0 runtime](https://dotnet.microsoft.com/download) to be installed.
+Install the NuGet package **Unclassified.DotnetMakeDeb** as a global tool. Then you can run it from all directories to create your Debian package. This requires the [.NET runtime](https://dotnet.microsoft.com/download) 6.0 or later to be installed.
 
 Installation:
 
